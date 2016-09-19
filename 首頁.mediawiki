@@ -1,1 +1,62 @@
-Welcome to the cyshwiki wiki!
+<div class="main-page-banner">
+<div class="banner-left">
+<div class="top-8-words">旭陵雨豆-嘉義高中</div>
+<h1>旭陵百科</h1>
+<div class="bottom-counter">開站以來已有<em>{{NUMBEROFPAGES}}</em>個頁面，<em>{{NUMBEROFUSERS}}</em>位註冊用戶及超過<em>{{NUMBEROFEDITS}}</em>次編輯</div>
+</div>
+<div class="banner-right">
+<ul>
+<li>[[特殊:頁面分類|分類索引]]</li>
+<li>[[編輯教學|編輯教學]]</li>
+<li>[[特殊:待撰頁面|待撰頁面]]</li>
+</ul>
+</div>
+</div>
+<div class="main-page-main">
+<div class="main-left">
+<div class="main-content-1">
+<div class="as-h4">嘉義高中特色教師</div>
+<DPL>
+category = 嘉義高中老師
+count = 15
+ordermethod = size
+order = descending
+nottitlematch = 嘉義高中老師
+</DPL>
+</div>
+<div class="main-content-2">
+<div class="as-h4">特色頁面</div>
+<DPL>
+category = 嘉義高中學生|嘉義高中校園‏‎|嘉義高中活動‏‎|嘉義高中社團‏‎
+count = 12
+ordermethod = size
+order = descending
+</DPL>
+</div>
+<div class="main-content-3">
+<div class="as-h4">隨機頁面</div>
+<random limit="11" />
+</div>
+</div>
+<div class="main-right">
+<div class="main-recent-modify">
+<div class="as-h4">最近編輯</div>
+<recent limit="10" />
+</div>
+<div class="facebook-timeline">
+<fbtimeline />
+</div>
+</div>
+</div>
+<div class="wikipedia">
+<div class="my-wiki-item">
+<div>
+<div class="as-h4">[https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E7%AB%8B%E5%98%89%E7%BE%A9%E9%AB%98%E7%B4%9A%E4%B8%AD%E5%AD%B8 維基百科裡的嘉義高中]</div>
+國立嘉義高級中學（英文：National Chiayi Senior High School,CYSH），簡稱嘉義高中、嘉中，別稱旭陵岡，前身為日治時期臺南州立嘉義中學校，創立於1924年(大正13年)，是台灣少數歷史將近百年的高級中學之一。日本戰敗後，改為臺灣省立嘉義中學，1968年初中部結束，改為臺灣省立嘉義高級中學，2000年，改隷於教育部，更名為現今校名。旭陵岡，出自於日治時期校歌中旭陵一詞，日治時期校友組成的校友會亦叫旭陵會。</div>
+</div>
+<div class="my-wiki-item">
+<div>
+<div class="as-h4">[http://zh.uncyclopedia.info/wiki/%E5%8A%A0%E4%B8%80%E9%AB%98%E4%B8%AD 偽基百科裡的加一高中]</div>
+果粒加一高級中學，簡稱加一高中、家中，別稱噓0肛。號稱明星高中，不過如果賤狗中學是天后中的范冰冰的話，那加一高中就是天后中的白冰冰；如果台台一台是香港四大天王中的Andy佬的話，那加一高中就是四大天王中的Leon哩。原本是純和尚學校，但為了使校內陰陽調和，所以陸續開辦沒書班與陰穢班，從此，除了原本就有為數不少的少女系男孩，再加上考不上加一女中又想讀第一志願的沒書班、陰晦班女生，學校已呈現陰盛陽衰的態勢。</div>
+</div>
+</div>
